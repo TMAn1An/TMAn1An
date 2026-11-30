@@ -40,7 +40,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.Sc. in Computer Science & Engineering at **IUBAT**
-- 📧 Contact: **23203237@iubat.edu**
+- 📧 Contact: **23203037@iubat.edu**
 - ⚙️ Vice Chair (Technical), **IEEE IUBAT Student Branch**
 - 🔬 Undergraduate thesis: span-level hallucination detection in Bengali (multi-task learning, cross-lingual transfer)
 - 🏆 ICPC preliminary rounds participant
