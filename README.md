@@ -31,6 +31,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+[![Email](https://shields.io)](mailto:23203237@iubat.edu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/moyeenulislammollik)
 [![Codeforces](https://img.shields.io/badge/Codeforces-TM__An1An-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/TM_An1An)
 
@@ -39,6 +40,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.Sc. in Computer Science & Engineering at **IUBAT**
+- 📧 Contact: **23203237@iubat.edu**
 - ⚙️ Vice Chair (Technical), **IEEE IUBAT Student Branch**
 - 🔬 Undergraduate thesis: span-level hallucination detection in Bengali (multi-task learning, cross-lingual transfer)
 - 🏆 ICPC preliminary rounds participant
