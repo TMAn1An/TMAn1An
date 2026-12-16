@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7c3aed&height=200&section=header&text=Hi%20I%20am%20Mainul&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Founder%2C%20UnWait%20%7C%20CSE%20%40%20IUBAT&descAlignY=58&descSize=18" alt="header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=560&lines=Founder+of+UnWait+%C2%B7+LiveQueue;Full-stack+%26+mobile+developer;Bengali+NLP+researcher;ICPC+Dhaka+Regional+2026+onsite)](https://mainul.pro.bd)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=560&lines=Founder+of+UnWait;Full-stack+%26+mobile+developer;Bengali+NLP+researcher;ICPC+Dhaka+Regional+2026+onsite)](https://mainul.pro.bd)
 
 ![Profile views](https://komarev.com/ghpvc/?username=TMAn1An&label=Profile%20views&color=0e75b6&style=flat)
 
@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-- 🚀 Founder of **UnWait**, building **LiveQueue**: a multi-tenant, real-time queue platform in production (TypeScript, PostgreSQL, React, Flutter)
+- 🚀 Founder of **UnWait**: a multi-tenant, real-time queue platform, currently in development (TypeScript, PostgreSQL, React, Flutter)
 - 🎓 Final-year B.Sc. in Computer Science & Engineering at **IUBAT** (expected May 2027)
 - 💼 Freelance full-stack developer since 2021, with clients in the United States and Australia
 - ⚙️ Vice Chair, **IEEE IUBAT Student Branch**
@@ -61,7 +61,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **LiveQueue** (UnWait) | Real-time queue management SaaS: QR join, live position, push notifications, staff dashboard | TypeScript, Express, PostgreSQL, Prisma, React, Flutter |
+| **UnWait** (in development) | Real-time queue management SaaS: QR join, live position, push notifications, staff dashboard | TypeScript, Express, PostgreSQL, Prisma, React, Flutter |
 | **TDA Studbook** | Digital horse registry for an Australian client, delivered and in extension | Next.js, Express, PostgreSQL, PayPal, Cloudflare R2 |
 | [**IUBAT Bus Tracker**](https://github.com/TMAn1An/bustracker) | Live, crowd-powered campus bus tracker · [live](https://bustracker.iubat.workers.dev) | Cloudflare Workers, Turso, PWA |
 | [**Music Space**](https://github.com/binarywear/Shared-Music-Space) | Listen to YouTube in sync with friends · [live](https://music-space-chi.vercel.app) | ASP.NET Core 8, SignalR |
